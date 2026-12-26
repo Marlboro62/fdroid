@@ -16,8 +16,14 @@ Builds:
     subdir: app
     gradle:
       - yes
+  - versionName: 0.2.48
+    versionCode: 51
+    commit: 13d00b159c0782d002f7dc8bf759d3c64e4f6b9c
+    subdir: app
+    gradle:
+      - yes
 
 AllowedAPKSigningKeys: 21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4
 
-CurrentVersion: 0.2.47
-CurrentVersionCode: 50
+CurrentVersion: 0.2.48
+CurrentVersionCode: 51
