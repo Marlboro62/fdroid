@@ -1,0 +1,10 @@
+repo_url: https://marlboro62.github.io/fdroid/repo
+repo_name: M62 Apps
+repo_description: Dépôt F-Droid de M62 Apps. Il propose OBD2HA Lite, l'application Android qui envoie les données OBD2 de la voiture vers Home Assistant.
+repo_icon: icon.png
+archive_older: 0
+repo_keyalias: fdroid
+keystore: ../fdroid-signature/fdroid.p12
+keystorepass: {env: FDROID_PASS}
+keypass: {env: FDROID_PASS}
+keydname: CN=M62 Apps F-Droid

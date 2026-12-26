@@ -1,0 +1,23 @@
+Categories:
+  - Connectivity
+License: GPL-3.0-or-later
+AuthorName: M62 Apps
+AuthorEmail: m62apps@proton.me
+SourceCode: https://github.com/Marlboro62/obd2-home-assistant
+IssueTracker: https://github.com/Marlboro62/obd2-home-assistant/issues
+Changelog: https://github.com/Marlboro62/obd2-home-assistant/releases
+
+AutoName: OBD2HA Lite
+
+Builds:
+  - versionName: 0.2.47
+    versionCode: 50
+    commit: 0e7c89cba0fab6780714c9daab73d37dbee21386
+    subdir: app
+    gradle:
+      - yes
+
+AllowedAPKSigningKeys: 21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4
+
+CurrentVersion: 0.2.47
+CurrentVersionCode: 50

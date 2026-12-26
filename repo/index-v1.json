@@ -1,0 +1,153 @@
+{
+  "repo": {
+    "timestamp": 1798313809000,
+    "version": 20002,
+    "name": "M62 Apps",
+    "icon": "icon.png",
+    "address": "https://marlboro62.github.io/fdroid/repo",
+    "description": "D\u00e9p\u00f4t F-Droid de M62 Apps. Il propose OBD2HA Lite, l'application Android qui envoie les donn\u00e9es OBD2 de la voiture vers Home Assistant."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "allowedAPKSigningKeys": [
+        "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4"
+      ],
+      "authorEmail": "m62apps@proton.me",
+      "authorName": "M62 Apps",
+      "categories": [
+        "Connectivity"
+      ],
+      "changelog": "https://github.com/Marlboro62/obd2-home-assistant/releases",
+      "suggestedVersionName": "0.2.47",
+      "suggestedVersionCode": "50",
+      "issueTracker": "https://github.com/Marlboro62/obd2-home-assistant/issues",
+      "license": "GPL-3.0-or-later",
+      "sourceCode": "https://github.com/Marlboro62/obd2-home-assistant",
+      "added": 1798313778000,
+      "packageName": "io.github.m62apps.obd2ha.lite",
+      "lastUpdated": 1798313778000,
+      "localized": {
+        "en-US": {
+          "description": "OBD2HA Lite connects your car to your own Home Assistant and watches over your trips. The interface is in French only.\n\nWITHOUT AN ADAPTER\n\u2022 Danger zones in France: banner and voice announcement\n\u2022 Crash detection: after an impact followed by a stop, the phone rings and shows SOS, your contact and \"I'm fine\". With no answer within 30 seconds, your Home Assistant can alert your relatives\n\u2022 Car position in Home Assistant\n\u2022 Map with accidents and roadworks on French national roads\n\u2022 Demo car to try everything\n\nWITH AN OBD2 ADAPTER (ELM327 Bluetooth, Bluetooth Low Energy or Wi-Fi)\n\u2022 Standard readings: speed, engine speed, temperatures, fuel, voltage\n\u2022 Engine fault codes with their meaning\n\u2022 Alarms on the readings you choose\n\u2022 Timers, for closed circuits only\n\nGOOD TO KNOW\n\u2022 The OBD2HA integration must be installed in your Home Assistant\n\u2022 The position is collected between \"D\u00e9marrer\" and \"Arr\u00eater\", even when the app is closed. A notification stays visible meanwhile. You can refuse\n\u2022 Crash detection is an aid, not an emergency system: an accident may go unnoticed and false alarms are possible. The app never calls emergency services by itself\n\u2022 This edition handles one car. Features marked with a padlock are not available in the Lite edition\n\u2022 No account, no ads, no analytics\n\nIndependent app, not affiliated with Home Assistant or any car maker.\nDanger zones: French Ministry of the Interior, data.gouv.fr, Licence Ouverte 2.0, completed by OpenStreetMap (ODbL). Accidents and roadworks: Bison Fut\u00e9, Licence Ouverte 2.0. Map: OpenFreeMap, \u00a9 OpenMapTiles, OpenStreetMap data.\n",
+          "icon": "icon_7m8fDHGiA85tG7K1QdZhNPdn1DVf6UaSkZMZGvidqOk=.png",
+          "name": "OBD2HA Lite",
+          "summary": "Your car in Home Assistant: OBD2 readings, danger zones and SOS",
+          "whatsNew": "\u2022 World map with accidents, obstacles and roadworks on French national roads\n\u2022 Report a hazard to your other phones, through your own Home Assistant\n\u2022 Danger zones completed with OpenStreetMap data\n\u2022 Report a bug or suggest an idea from the app\n\u2022 Free software, GPL-3.0 licensed\n"
+        },
+        "fr-FR": {
+          "description": "OBD2HA Lite relie votre voiture \u00e0 votre Home Assistant et veille sur vos trajets.\n\nSANS ADAPTATEUR\n\u2022 Zones de danger : un bandeau et une annonce vocale \u00e0 l'entr\u00e9e de chaque zone, en France\n\u2022 D\u00e9tection d'accident : apr\u00e8s un choc suivi d'un arr\u00eat, le t\u00e9l\u00e9phone sonne et affiche SOS, votre contact et \u00ab Je vais bien \u00bb\n\u2022 Sans r\u00e9ponse en 30 secondes, votre Home Assistant peut pr\u00e9venir vos proches avec l'heure et la position\n\u2022 Position de la voiture dans Home Assistant, pour savoir si elle est \u00e0 la maison\n\u2022 Carte du monde avec les accidents et travaux des routes nationales fran\u00e7aises, et les dangers signal\u00e9s par vos autres t\u00e9l\u00e9phones\n\u2022 Voiture de d\u00e9monstration pour tout essayer\n\nAVEC UN ADAPTATEUR OBD2 (ELM327 Bluetooth, Bluetooth basse consommation ou Wi-Fi)\n\u2022 Vitesse, r\u00e9gime, temp\u00e9ratures, carburant, tension : les mesures standard que donne votre voiture\n\u2022 Codes d\u00e9faut du moteur, avec leur signification\n\u2022 Alarmes sur les mesures de votre choix, \u00e0 l'\u00e9cran et \u00e0 voix haute\n\u2022 Chronos : 0 \u00e0 100, reprises, freinage, sur circuit ferm\u00e9 uniquement\n\nDANS HOME ASSISTANT\n\u2022 Un capteur par mesure, cr\u00e9\u00e9 automatiquement\n\u2022 Association par QR code\n\u2022 L'int\u00e9gration OBD2HA doit \u00eatre install\u00e9e dans votre Home Assistant\n\nVOS DONN\u00c9ES RESTENT CHEZ VOUS\n\u2022 Pas de compte, pas de publicit\u00e9, pas de statistiques\n\u2022 Les donn\u00e9es vont \u00e0 votre propre Home Assistant, jamais \u00e0 l'\u00e9diteur\n\nPOSITION, M\u00caME APPLICATION FERM\u00c9E\nOBD2HA Lite recueille la position entre \u00ab D\u00e9marrer \u00bb et \u00ab Arr\u00eater \u00bb, m\u00eame quand l'application est ferm\u00e9e ou l'\u00e9cran \u00e9teint, pour situer la voiture, signaler les zones de danger et d\u00e9tecter un accident. Une notification reste visible pendant ce temps. Vous pouvez refuser.\n\n\u00c0 SAVOIR\n\u2022 La d\u00e9tection d'accident est une aide, pas un syst\u00e8me de secours : un accident peut passer inaper\u00e7u et une fausse alerte est possible\n\u2022 L'application n'appelle jamais les secours toute seule\n\u2022 Des zones de danger peuvent manquer : respectez toujours les limitations\n\u2022 Cette \u00e9dition g\u00e8re une voiture. Les fonctions marqu\u00e9es d'un cadenas ne sont pas disponibles dans l'\u00e9dition Lite\n\u2022 Ne manipulez pas le t\u00e9l\u00e9phone en conduisant\n\nApplication ind\u00e9pendante, sans lien avec Home Assistant ni avec un constructeur automobile.\nZones calcul\u00e9es \u00e0 partir des donn\u00e9es du minist\u00e8re de l'Int\u00e9rieur, data.gouv.fr, Licence Ouverte 2.0, compl\u00e9t\u00e9es par OpenStreetMap (ODbL). Accidents et travaux : Bison Fut\u00e9, Licence Ouverte 2.0. Carte : OpenFreeMap, \u00a9 OpenMapTiles, donn\u00e9es OpenStreetMap. OBD2HA n'est pas une application officielle de l'\u00c9tat.\n",
+          "icon": "icon_7m8fDHGiA85tG7K1QdZhNPdn1DVf6UaSkZMZGvidqOk=.png",
+          "name": "OBD2HA Lite",
+          "summary": "Votre voiture dans Home Assistant : mesures OBD2, zones de danger et SOS",
+          "whatsNew": "\u2022 Carte du monde avec les accidents, obstacles et travaux des routes nationales fran\u00e7aises\n\u2022 Signaler un danger \u00e0 vos autres t\u00e9l\u00e9phones, par votre Home Assistant\n\u2022 Zones de danger compl\u00e9t\u00e9es par OpenStreetMap\n\u2022 Signaler un bug ou proposer une id\u00e9e depuis l'application\n\u2022 Logiciel libre, sous licence GPL-3.0\n"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "io.github.m62apps.obd2ha.lite": [
+      {
+        "added": 1798313778000,
+        "apkName": "io.github.m62apps.obd2ha.lite_50.apk",
+        "hash": "d105ae244d193ed05cc7a9b763afed45b55b9db1f4f9327490a4ec28f2406132",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "io.github.m62apps.obd2ha.lite",
+        "sig": "6d46c4db8413d846c8106c156520ea64",
+        "signer": "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4",
+        "size": 3790103,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH",
+            30
+          ],
+          [
+            "android.permission.BLUETOOTH_ADMIN",
+            30
+          ],
+          [
+            "android.permission.BLUETOOTH_CONNECT",
+            null
+          ],
+          [
+            "android.permission.BLUETOOTH_SCAN",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.CHANGE_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.USE_FULL_SCREEN_INTENT",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.CALL_PHONE",
+            null
+          ],
+          [
+            "io.github.m62apps.obd2ha.lite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 50,
+        "versionName": "0.2.47"
+      }
+    ]
+  }
+}

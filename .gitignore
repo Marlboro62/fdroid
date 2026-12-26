@@ -1,0 +1,9 @@
+/tmp/
+/stats/
+/unsigned/
+/archive/
+/repo/status/
+*.p12
+*.env
+srclibs/
+__pycache__/

@@ -1,0 +1,17 @@
+{
+  "repo": {
+    "timestamp": 1798313809000
+  },
+  "packages": {
+    "io.github.m62apps.obd2ha.lite": {
+      "versions": {
+        "d105ae244d193ed05cc7a9b763afed45b55b9db1f4f9327490a4ec28f2406132": {
+          "whatsNew": {
+            "en-US": "• World map with accidents, obstacles and roadworks on French national roads\n• Report a hazard to your other phones, through your own Home Assistant\n• Danger zones completed with OpenStreetMap data\n• Report a bug or suggest an idea from the app\n• Free software, GPL-3.0 licensed\n",
+            "fr-FR": "• Carte du monde avec les accidents, obstacles et travaux des routes nationales françaises\n• Signaler un danger à vos autres téléphones, par votre Home Assistant\n• Zones de danger complétées par OpenStreetMap\n• Signaler un bug ou proposer une idée depuis l'application\n• Logiciel libre, sous licence GPL-3.0\n"
+          }
+        }
+      }
+    }
+  }
+}
