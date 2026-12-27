@@ -1,0 +1,17 @@
+{
+  "repo": {
+    "timestamp": 1798382621000
+  },
+  "packages": {
+    "io.github.m62apps.obd2ha.lite": {
+      "versions": {
+        "ca71f83f62d91956532198f5de1f99b79cfd90742d847387f52e8dcef0d86a15": {
+          "whatsNew": {
+            "en-US": "• Trial: oil, coolant and odometer for Peugeot and Citroën 1.6 HDi engines (Bosch EDC17), to enable in the car settings\n",
+            "fr-FR": "• À l'essai : huile, eau et kilométrage des Peugeot et Citroën 1.6 HDi (Bosch EDC17), à cocher dans la voiture\n"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,13 +1,105 @@
 {
   "repo": {
-    "timestamp": 1798320753000
+    "timestamp": 1798382621000
   },
   "packages": {
     "io.github.m62apps.obd2ha.lite": {
       "metadata": {
-        "lastUpdated": 1798320753000
+        "lastUpdated": 1798382591000
       },
       "versions": {
+        "ca71f83f62d91956532198f5de1f99b79cfd90742d847387f52e8dcef0d86a15": {
+          "added": 1798382591000,
+          "file": {
+            "name": "/io.github.m62apps.obd2ha.lite_52.apk",
+            "sha256": "ca71f83f62d91956532198f5de1f99b79cfd90742d847387f52e8dcef0d86a15",
+            "size": 3790103
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.2.49",
+            "versionCode": 52,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADMIN",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_SCAN"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.CHANGE_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "io.github.m62apps.obd2ha.lite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• Trial: oil, coolant and odometer for Peugeot and Citroën 1.6 HDi engines (Bosch EDC17), to enable in the car settings\n",
+            "fr-FR": "• À l'essai : huile, eau et kilométrage des Peugeot et Citroën 1.6 HDi (Bosch EDC17), à cocher dans la voiture\n"
+          }
+        },
         "bebcc4e295679daba50fd8f9f7f4c03dbecb4fe24252e697b17e0485466e9b9b": {
           "added": 1798320753000,
           "file": {
