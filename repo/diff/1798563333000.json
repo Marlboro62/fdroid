@@ -1,0 +1,106 @@
+{
+  "repo": {
+    "timestamp": 1798570558000
+  },
+  "packages": {
+    "io.github.m62apps.obd2ha.lite": {
+      "metadata": {
+        "lastUpdated": 1798570557000
+      },
+      "versions": {
+        "35ab6659f561f168ad434d6e1fffb87d692d6d1b622d29e278eda79332ce7808": {
+          "added": 1798570557000,
+          "file": {
+            "name": "/io.github.m62apps.obd2ha.lite_57.apk",
+            "sha256": "35ab6659f561f168ad434d6e1fffb87d692d6d1b622d29e278eda79332ce7808",
+            "size": 3970971
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.2.54",
+            "versionCode": 57,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADMIN",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_SCAN"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.CHANGE_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "io.github.m62apps.obd2ha.lite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• My themes: keep several looks under a name and switch between them\n• Share a theme as a small file, with nothing about your car or Home Assistant\n• Import someone else's theme: you see it before adding it\n",
+            "fr-FR": "• Mes thèmes : garde plusieurs apparences sous un nom et passe de l'une à l'autre\n• Partage un thème dans un petit fichier, sans rien sur ta voiture ni sur Home Assistant\n• Importe le thème de quelqu'un d'autre : tu le vois avant de l'ajouter\n"
+          }
+        }
+      }
+    }
+  }
+}
