@@ -14,7 +14,7 @@
       }
     },
     "address": "https://marlboro62.github.io/fdroid/repo",
-    "timestamp": 1798390594000,
+    "timestamp": 1798522416000,
     "categories": {
       "Connectivity": {
         "name": {
@@ -32,7 +32,7 @@
         ],
         "changelog": "https://github.com/Marlboro62/obd2-home-assistant/releases",
         "issueTracker": "https://github.com/Marlboro62/obd2-home-assistant/issues",
-        "lastUpdated": 1798390594000,
+        "lastUpdated": 1798522416000,
         "license": "GPL-3.0-or-later",
         "sourceCode": "https://github.com/Marlboro62/obd2-home-assistant",
         "authorEmail": "m62apps@proton.me",
@@ -64,6 +64,98 @@
         "preferredSigner": "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4"
       },
       "versions": {
+        "82e395d2fba6012787951d2be2d3339ed8aa15f9a42e0088ef7baec635ccb42c": {
+          "added": 1798522416000,
+          "file": {
+            "name": "/io.github.m62apps.obd2ha.lite_55.apk",
+            "sha256": "82e395d2fba6012787951d2be2d3339ed8aa15f9a42e0088ef7baec635ccb42c",
+            "size": 3839255
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.2.52",
+            "versionCode": 55,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADMIN",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_SCAN"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.CHANGE_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "io.github.m62apps.obd2ha.lite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• Car logbook (in settings): summary per driver, battery, maintenance\n• Notification at the end of a trip: distance, duration, driver, new fault codes\n• Maintenance reminders by distance or date\n• To share it between phones: OBD2HA integration 0.2.52\n",
+            "fr-FR": "• Carnet de la voiture (Réglages) : bilan par conducteur, batterie, entretien\n• Notification de fin de trajet : distance, durée, conducteur, nouveaux codes défaut\n• Rappel d'entretien selon les kilomètres ou la date\n• Pour le partager entre téléphones : intégration OBD2HA 0.2.52\n"
+          }
+        },
         "aace1aad798904f10ba394907bd898580678aa102581f4362ecc8bd4cc38977b": {
           "added": 1798390594000,
           "file": {

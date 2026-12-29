@@ -1,0 +1,4 @@
+• Car logbook (in settings): summary per driver, battery, maintenance
+• Notification at the end of a trip: distance, duration, driver, new fault codes
+• Maintenance reminders by distance or date
+• To share it between phones: OBD2HA integration 0.2.52

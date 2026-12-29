@@ -1,0 +1,4 @@
+• Carnet de la voiture (Réglages) : bilan par conducteur, batterie, entretien
+• Notification de fin de trajet : distance, durée, conducteur, nouveaux codes défaut
+• Rappel d'entretien selon les kilomètres ou la date
+• Pour le partager entre téléphones : intégration OBD2HA 0.2.52
