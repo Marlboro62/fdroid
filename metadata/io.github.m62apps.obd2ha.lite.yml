@@ -32,8 +32,10 @@ Builds:
     versionCode: 56
   - versionName: 0.2.54
     versionCode: 57
+  - versionName: 0.2.55
+    versionCode: 58
 
 AllowedAPKSigningKeys: 21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4
 
-CurrentVersion: 0.2.54
-CurrentVersionCode: 57
+CurrentVersion: 0.2.55
+CurrentVersionCode: 58
