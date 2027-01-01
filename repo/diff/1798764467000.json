@@ -1,13 +1,105 @@
 {
   "repo": {
-    "timestamp": 1798768647000
+    "timestamp": 1798770373000
   },
   "packages": {
     "io.github.m62apps.obd2ha.lite": {
       "metadata": {
-        "lastUpdated": 1798768647000
+        "lastUpdated": 1798770373000
       },
       "versions": {
+        "a8723ab1f80194d0adf93254773d89685437458a1438857488d434876cf244eb": {
+          "added": 1798770373000,
+          "file": {
+            "name": "/io.github.m62apps.obd2ha.lite_69.apk",
+            "sha256": "a8723ab1f80194d0adf93254773d89685437458a1438857488d434876cf244eb",
+            "size": 4054027
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.3.3",
+            "versionCode": 69,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADMIN",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_SCAN"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.CHANGE_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "io.github.m62apps.obd2ha.lite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• Demo mode: your first name is no longer written in the made-up car's log, nor sent to your Home Assistant\n",
+            "fr-FR": "• Mode démo : ton prénom n'est plus noté dans le carnet de la voiture inventée, ni envoyé à ton Home Assistant\n"
+          }
+        },
         "bc96fefb992892784f6d552733c163277b258b31934e5601bd3a5a524b03aac4": {
           "added": 1798768647000,
           "file": {
