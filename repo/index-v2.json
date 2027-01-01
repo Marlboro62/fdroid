@@ -14,7 +14,7 @@
       }
     },
     "address": "https://marlboro62.github.io/fdroid/repo",
-    "timestamp": 1798770373000,
+    "timestamp": 1798795381000,
     "categories": {
       "Connectivity": {
         "name": {
@@ -32,7 +32,7 @@
         ],
         "changelog": "https://github.com/Marlboro62/obd2-home-assistant/releases",
         "issueTracker": "https://github.com/Marlboro62/obd2-home-assistant/issues",
-        "lastUpdated": 1798770373000,
+        "lastUpdated": 1798795381000,
         "license": "GPL-3.0-or-later",
         "sourceCode": "https://github.com/Marlboro62/obd2-home-assistant",
         "authorEmail": "m62apps@proton.me",
@@ -64,6 +64,98 @@
         "preferredSigner": "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4"
       },
       "versions": {
+        "e4ff557302d32f7936fe687e5b607a3ca34e107f8d3b613202e60919e1d6d694": {
+          "added": 1798795381000,
+          "file": {
+            "name": "/io.github.m62apps.obd2ha.lite_70.apk",
+            "sha256": "e4ff557302d32f7936fe687e5b607a3ca34e107f8d3b613202e60919e1d6d694",
+            "size": 4070415
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.3.4",
+            "versionCode": 70,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADMIN",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_SCAN"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.CHANGE_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "io.github.m62apps.obd2ha.lite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "- New \"Nitro\" dashboard: linked glowing dials, chrome arcs, red or amber alerts\n- Themes can be downloaded from the app, in Settings > Theme and dials > My themes\n",
+            "fr-FR": "- Nouveau tableau de bord « Nitro » : cadrans lumineux reliés, arcs chromés, alertes en rouge ou en orange\n- Thèmes à télécharger depuis l'application, dans Réglages > Thème et cadrans > Mes thèmes\n"
+          }
+        },
         "a8723ab1f80194d0adf93254773d89685437458a1438857488d434876cf244eb": {
           "added": 1798770373000,
           "file": {

@@ -1,0 +1,106 @@
+{
+  "repo": {
+    "timestamp": 1798795381000
+  },
+  "packages": {
+    "io.github.m62apps.obd2ha.lite": {
+      "metadata": {
+        "lastUpdated": 1798795381000
+      },
+      "versions": {
+        "e4ff557302d32f7936fe687e5b607a3ca34e107f8d3b613202e60919e1d6d694": {
+          "added": 1798795381000,
+          "file": {
+            "name": "/io.github.m62apps.obd2ha.lite_70.apk",
+            "sha256": "e4ff557302d32f7936fe687e5b607a3ca34e107f8d3b613202e60919e1d6d694",
+            "size": 4070415
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.3.4",
+            "versionCode": 70,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADMIN",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_SCAN"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.CHANGE_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "io.github.m62apps.obd2ha.lite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "- New \"Nitro\" dashboard: linked glowing dials, chrome arcs, red or amber alerts\n- Themes can be downloaded from the app, in Settings > Theme and dials > My themes\n",
+            "fr-FR": "- Nouveau tableau de bord « Nitro » : cadrans lumineux reliés, arcs chromés, alertes en rouge ou en orange\n- Thèmes à télécharger depuis l'application, dans Réglages > Thème et cadrans > Mes thèmes\n"
+          }
+        }
+      }
+    }
+  }
+}
