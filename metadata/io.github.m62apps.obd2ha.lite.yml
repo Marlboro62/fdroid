@@ -36,8 +36,10 @@ Builds:
     versionCode: 58
   - versionName: 0.3.1
     versionCode: 67
+  - versionName: 0.3.2
+    versionCode: 68
 
 AllowedAPKSigningKeys: 21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4
 
-CurrentVersion: 0.3.1
-CurrentVersionCode: 67
+CurrentVersion: 0.3.2
+CurrentVersionCode: 68

@@ -1,0 +1,106 @@
+{
+  "repo": {
+    "timestamp": 1798768647000
+  },
+  "packages": {
+    "io.github.m62apps.obd2ha.lite": {
+      "metadata": {
+        "lastUpdated": 1798768647000
+      },
+      "versions": {
+        "bc96fefb992892784f6d552733c163277b258b31934e5601bd3a5a524b03aac4": {
+          "added": 1798768647000,
+          "file": {
+            "name": "/io.github.m62apps.obd2ha.lite_68.apk",
+            "sha256": "bc96fefb992892784f6d552733c163277b258b31934e5601bd3a5a524b03aac4",
+            "size": 4054027
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.3.2",
+            "versionCode": 68,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "21a6d764e6ab6db71e4cc4daf0390461b1bfaf982cf7f2502f47a5df5aebb9a4"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_ADMIN",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.BLUETOOTH_CONNECT"
+              },
+              {
+                "name": "android.permission.BLUETOOTH_SCAN"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.CHANGE_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "io.github.m62apps.obd2ha.lite.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "whatsNew": {
+            "en-US": "• Demo mode in Settings: a made-up car to discover the app, show it or take screenshots. Your car, position and first name stay out of it, and everything comes back at the end\n• Home Assistant has its own demo mode too, with no phone or adapter: Configure > Demo mode (integration 0.3.3)\n",
+            "fr-FR": "• Mode démo dans Réglages : une voiture inventée pour découvrir l'appli, la montrer ou faire des captures. Ta voiture, ta position et ton prénom restent à l'écart, et tout revient à la fin\n• Home Assistant a aussi son mode démonstration, sans téléphone ni adaptateur : Configurer > Mode démonstration (intégration 0.3.3)\n"
+          }
+        }
+      }
+    }
+  }
+}
